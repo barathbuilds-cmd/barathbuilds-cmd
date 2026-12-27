@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I’m Barathraj 👋
 
-<!--
-**barathbuilds-cmd/barathbuilds-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Student | Full-Stack Developer
 
-Here are some ideas to get you started:
+I enjoy building useful web applications and exploring how AI can solve real-world problems. I share my journey and projects as **Barath Builds**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m working on
+
+- **Nesto** — a rental marketplace for tenants and landlords.
+- **Barath Builds AI Reel Engine** — an AI-assisted content creation project.
+- **Student Marks Prediction** — a machine learning project exploring student performance.
+
+## Technologies
+
+**Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS  
+**Backend:** Node.js, Express, Python, FastAPI, Django  
+**Data & tools:** MongoDB, scikit-learn, Git, GitHub
+
+## Interests
+
+Full-stack development · AI applications · Automation · Building products
+
+Thanks for visiting! More projects and documentation are coming soon.
